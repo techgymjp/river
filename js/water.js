@@ -290,7 +290,7 @@ export class Effects {
     const pal = S.leaf.map((c) => new THREE.Color().setRGB(c[0], c[1], c[2], THREE.SRGBColorSpace));
     for (let i = 0; i < this.LN; i++) this.leafMesh.setColorAt(i, pal[i % pal.length]);
     this.leafMesh.instanceColor.needsUpdate = true;
-    this.leafCount = S.label === '紅葉' ? this.LN : 30;
+    this.leafCount = S.fall ? this.LN : 30;
   }
 
   respawnMist(i, age = 0) {

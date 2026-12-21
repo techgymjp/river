@@ -29,7 +29,14 @@ if (app) {
     fs.writeFileSync(f, kept.join('\n'));
   };
   strip('index.html', 'id="storeLinks"');        // Google Play へのリンク（Web 版だけ）
-  strip('js/i18n.js', "'title.getAndroid'");     // その文言
+  // その文言（言語ファイルごと。同じ行のほかの文言は残すよう、この項目だけを消す）
+  for (const f of fs.readdirSync(path.join(out, 'js', 'lang'))) {
+    const file = path.join(out, 'js', 'lang', f);
+    const src = fs.readFileSync(file, 'utf8');
+    const dst = src.replace(/'title\.getAndroid':\s*'(?:[^'\\]|\\.)*',?\s*/g, '');
+    if (dst === src) throw new Error(`'title.getAndroid' not found in js/lang/${f}`);
+    fs.writeFileSync(file, dst);
+  }
   strip('js/main.js', '@web-only');
   strip('js/shared.js', '@web-only');
 }

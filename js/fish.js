@@ -9,24 +9,24 @@ import { mulberry32 } from './noise.js';
 
 export const SPECIES = {
   yamame: {
-    name: 'ヤマメ', min: 14, max: 34, exp: 2.0, biteRate: 1.7, window: 0.5, power: 1.0, jumpy: 0.3, points: 1.4, interest: 0.55,
-    fin: 0x6a6a55, desc: '渓流の女王。体側のパーマークが美しい。警戒心が強く、アタリは一瞬。',
+    min: 14, max: 34, exp: 2.0, biteRate: 1.7, window: 0.5, power: 1.0, jumpy: 0.3, points: 1.4, interest: 0.55,
+    fin: 0x6a6a55,
   },
   iwana: {
-    name: 'イワナ', min: 16, max: 45, exp: 2.2, biteRate: 1.3, window: 0.85, power: 1.15, jumpy: 0.05, points: 1.5, interest: 0.65,
-    fin: 0x7a5a3a, desc: '源流の主。岩陰や滝壺に潜み、エサをしっかり咥える。',
+    min: 16, max: 45, exp: 2.2, biteRate: 1.3, window: 0.85, power: 1.15, jumpy: 0.05, points: 1.5, interest: 0.65,
+    fin: 0x7a5a3a,
   },
   niji: {
-    name: 'ニジマス', min: 22, max: 52, exp: 1.7, biteRate: 1.5, window: 0.6, power: 1.35, jumpy: 0.5, points: 1.2, interest: 0.6,
-    fin: 0x6d7060, desc: '強烈な引きとジャンプ。体側の虹色の帯が特徴。',
+    min: 22, max: 52, exp: 1.7, biteRate: 1.5, window: 0.6, power: 1.35, jumpy: 0.5, points: 1.2, interest: 0.6,
+    fin: 0x6d7060,
   },
   ayu: {
-    name: 'アユ', min: 15, max: 28, exp: 1.6, biteRate: 0, window: 0, power: 1.15, jumpy: 0.15, points: 2.0, interest: 0,
-    fin: 0xb59a48, tomo: true, desc: '清流の女王・香魚。瀬の苔を食み、縄張りに入ったおとりに体当たりする。友釣りでしか釣れない。',
+    min: 15, max: 28, exp: 1.6, biteRate: 0, window: 0, power: 1.15, jumpy: 0.15, points: 2.0, interest: 0,
+    fin: 0xb59a48, tomo: true,
   },
   ugui: {
-    name: 'ウグイ', min: 12, max: 28, exp: 1.3, biteRate: 2.3, window: 0.55, power: 0.6, jumpy: 0.0, points: 0.5, interest: 0.8,
-    fin: 0x8a8070, desc: '渓流の外道の代表格。よくエサをつつく。',
+    min: 12, max: 28, exp: 1.3, biteRate: 2.3, window: 0.55, power: 0.6, jumpy: 0.0, points: 0.5, interest: 0.8,
+    fin: 0x8a8070,
   },
 };
 

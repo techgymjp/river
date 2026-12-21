@@ -195,3 +195,31 @@ html[lang="en"] .logo.big { font-size: clamp(30px, 5.6vw, 52px); letter-spacing:
 .storeBtn { display: inline-block; text-decoration: none; font-size: 14px; padding: 7px 16px; border-radius: 999px; }
 .storeBtn::before { content: '▶ '; color: #01875f; }
 @media (max-height: 500px) { .storeLinks { margin-top: 6px; } .storeBtn { font-size: 12px; padding: 5px 12px; } }
+
+/* ---------- 多言語 ---------- */
+/* 英語以外も、長いゲーム名はロゴの字間と大きさを詰める（日本語は字間を広く取ったまま） */
+html:not([lang="ja"]) .logo { letter-spacing: .02em; }
+html:not([lang="ja"]) .logo.big { font-size: clamp(28px, 5.2vw, 50px); letter-spacing: .03em; line-height: 1.15; }
+@media (max-height: 500px) { html:not([lang="ja"]) .logo.big { font-size: 28px; } }
+/* アラビア語（右から左）：メニューや説明は右から左。ゲームの操作ボタンは画面の向き（◀ 上流／下流 ▶）を変えない */
+html[dir="rtl"] #hud, html[dir="rtl"] #mobileControls, html[dir="rtl"] #redo .buttons { direction: ltr; }
+html[dir="rtl"] #message, html[dir="rtl"] #fightHud .row span, html[dir="rtl"] #decoyHud .row span,
+html[dir="rtl"] #topLeft, html[dir="rtl"] #biteAlert, html[dir="rtl"] #redo .redoText { direction: rtl; unicode-bidi: plaintext; }
+html[dir="rtl"] .card td, html[dir="rtl"] .card th { text-align: right; }
+.langSel { font: inherit; font-size: 13px; padding: 4px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--paper); color: var(--ink); max-width: 46vw; }
+.legal .langSel { font-size: 12px; padding: 2px 4px; }
+/* 横向きのスマホ（高さが小さい）：釣り上げた魚のカードは、左に魚の絵・右に名前とボタンの 2 列にして、ボタンが画面外に出ないようにする */
+@media (max-height: 500px) {
+  .card.result { width: min(94vw, 700px); display: grid; grid-template-columns: 42% 1fr; column-gap: 16px; align-items: center; padding: 10px 16px; }
+  .card.result > * { grid-column: 2; }
+  .card.result .caught { grid-column: 1 / -1; }
+  .card.result #fishPreview { grid-column: 1; grid-row: 2 / span 5; height: 150px; margin: 0; }
+  .card.result .fishname { font-size: 22px; letter-spacing: .06em; }
+  .card.result .nums { margin: 2px 0; font-size: 14px; }
+  .card.result .nums span:first-child { font-size: 18px; }
+  .card.result #resDesc { font-size: 12px; margin: 4px 0; }
+  .card.result .buttons { margin-top: 4px; }
+  .card.result .buttons .btn { padding: 6px 10px; font-size: 13px; }
+}
+/* 右から左の言語でも、数値と単位（31.2 cm・+702 pt など）は左から右のまま */
+html[dir="rtl"] .nums span, html[dir="rtl"] #overScore, html[dir="rtl"] #timeLabel { direction: ltr; unicode-bidi: isolate; }

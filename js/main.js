@@ -10,7 +10,7 @@ import { Game } from './game.js';
 import { AudioSys, BGM } from './audio.js';
 import { UI } from './ui.js';
 import { createFishMesh } from './fish.js';
-import { t, tt, setLang, getLang, applyStatic, onLangChange, fishName } from './i18n.js';
+import { t, tt, setLang, getLang, applyStatic, onLangChange, fishName, LANGS } from './i18n.js';
 import { Ads, isNative, plugin } from './ads.js';
 import { TOUCH } from './game.js';
 
@@ -21,17 +21,17 @@ const lc = (a) => new THREE.Color().setRGB(a[0], a[1], a[2], THREE.SRGBColorSpac
 
 const TIMES = {
   morning: {
-    label: '朝マズメ', clock: 5 * 60 + 40, elev: 14, azim: -160, sun: [1.0, 0.8, 0.62], sunI: 3.6,
+    clock: 5 * 60 + 40, elev: 14, azim: -160, sun: [1.0, 0.8, 0.62], sunI: 3.6,
     hemiSky: [0.62, 0.7, 0.86], hemiGround: [0.36, 0.32, 0.24], hemiI: 2.0,
     top: [0.36, 0.53, 0.8], horizon: [0.96, 0.84, 0.74], fog: [0.8, 0.8, 0.82], fogD: 0.0095, exposure: 1.1, bite: 1.6,
   },
   noon: {
-    label: '日中', clock: 12 * 60 + 10, elev: 58, azim: 150, sun: [1.0, 0.96, 0.9], sunI: 3.8,
+    clock: 12 * 60 + 10, elev: 58, azim: 150, sun: [1.0, 0.96, 0.9], sunI: 3.8,
     hemiSky: [0.66, 0.76, 0.95], hemiGround: [0.36, 0.33, 0.24], hemiI: 1.9,
     top: [0.22, 0.44, 0.86], horizon: [0.74, 0.84, 0.95], fog: [0.74, 0.81, 0.9], fogD: 0.006, exposure: 0.95, bite: 1.0,
   },
   evening: {
-    label: '夕マズメ', clock: 17 * 60 + 20, elev: 11, azim: 25, sun: [1.0, 0.6, 0.34], sunI: 3.6,
+    clock: 17 * 60 + 20, elev: 11, azim: 25, sun: [1.0, 0.6, 0.34], sunI: 3.6,
     hemiSky: [0.62, 0.57, 0.72], hemiGround: [0.36, 0.28, 0.22], hemiI: 1.8,
     top: [0.3, 0.34, 0.62], horizon: [1.0, 0.64, 0.44], fog: [0.76, 0.62, 0.58], fogD: 0.009, exposure: 1.05, bite: 1.5,
   },
@@ -302,9 +302,13 @@ function refreshButtons() {
   $('btnSound').textContent = t(world.audio.enabled ? 'btn.sound.on' : 'btn.sound.off');
   $('btnBgm').textContent = t(world.bgm.on ? 'btn.bgm.on' : 'btn.bgm.off');
 }
-const toggleLang = () => setLang(getLang() === 'ja' ? 'en' : 'ja');
-$('btnLang').addEventListener('click', toggleLang);
-$('btnLang2').addEventListener('click', toggleLang);
+// 言語の選択（トップ画面と一時停止メニュー）。選択肢はその言語での名前
+document.querySelectorAll('.langSel').forEach((sel) => {
+  for (const [code, name] of LANGS) sel.add(new Option(name, code));
+  sel.value = getLang();
+  sel.addEventListener('change', () => setLang(sel.value));
+});
+onLangChange((l) => document.querySelectorAll('.langSel').forEach((sel) => { sel.value = l; }));
 onLangChange(() => {
   refreshButtons();
   updateTitleTip();
@@ -536,7 +540,7 @@ $('redoWatch').addEventListener('click', async () => {
 for (const ev of ['pointerdown', 'pointerup']) $('redo').addEventListener(ev, (e) => e.stopPropagation());
 
 // トップ画面の下に、バージョン（アプリ版）・プライバシーポリシー・広告の設定（EU など）
-if (window.APP_VERSION && window.APP_VERSION !== 'dev') $('buildInfo').textContent = window.APP_VERSION + '｜';
+if (window.APP_VERSION && window.APP_VERSION !== 'dev') $('buildInfo').textContent = window.APP_VERSION + ' | ';
 Ads.initDone.then(() => { if (Ads.privacyOptionsRequired) $('adPrivacy').hidden = false; });
 $('adPrivacyLink').addEventListener('click', (e) => { e.preventDefault(); Ads.showPrivacyOptions(); });
 const updatePrivacyLink = () => { $('privacyLink').href = t('url.privacy'); };
