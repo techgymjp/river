@@ -14,7 +14,7 @@ export default {
     'redo.watch': '広告を見て掛け直す', 'redo.next': '次へ（{s}）', 'redo.note': '逃した魚をもう一度掛ける（残り {n} / {max} 回）',
     'redo.loading': '広告を読み込み中…', 'redo.fail': '広告を読み込めませんでした',
     'msg.redo': '掛け直した！ 今度は逃がすな！',
-    'share.text': '渓流釣りで {n} 尾・{s} pt！{best}', 'share.best': '最大は{fish} {size}cm。', 'share.redo': '（掛け直し {r} 回）', 'share.tag': ' #渓流釣り', 'share.dialog': '釣果をシェア',
+    'share.text': '渓流釣りで {n} 尾・{s} pt！{best}', 'share.best': '最大は{fish} {size}cm。', 'share.redo': '（掛け直し {r} 回）', 'share.tag': ' #渓流釣り #techgym', 'share.dialog': '釣果をシェア',
     'share.catch': '渓流釣りで{fish} {size}cm を釣り上げた！{extra}', 'share.shaku': '尺物！', 'share.text0': '3D の渓流でヤマメ・イワナ・アユを狙う「渓流釣り」に挑戦中！', 'btn.share': 'シェア',
     'hint.idle.touch': '水面をタップで振り込み／◀ ▶ で移動',
     'msg.driftEnd.touch': '流しきり — 水面をタップして振り込み直そう',

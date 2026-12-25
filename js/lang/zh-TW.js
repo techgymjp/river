@@ -13,7 +13,7 @@ export default {
     'redo.watch': '看廣告重新上鉤', 'redo.next': '略過（{s}）', 'redo.note': '讓跑掉的魚再上鉤一次（剩餘 {n} / {max} 次）',
     'redo.loading': '廣告載入中…', 'redo.fail': '無法載入廣告',
     'msg.redo': '重新上鉤！這次別再讓牠跑了！',
-    'share.text': '我在《溪流釣魚 3D》釣到 {n} 尾、拿下 {s} pt！{best}', 'share.best': '最大尾：{fish} {size} cm。', 'share.redo': '（重新上鉤 {r} 次）', 'share.tag': ' #溪流釣魚3D', 'share.dialog': '分享漁獲',
+    'share.text': '我在《溪流釣魚 3D》釣到 {n} 尾、拿下 {s} pt！{best}', 'share.best': '最大尾：{fish} {size} cm。', 'share.redo': '（重新上鉤 {r} 次）', 'share.tag': ' #溪流釣魚3D #techgym', 'share.dialog': '分享漁獲',
     'share.catch': '我在《溪流釣魚 3D》釣到一尾 {size} cm 的{fish}！{extra}', 'share.shaku': '尺級大魚（30 cm 以上）！', 'share.text0': '在 3D 山間溪流挑戰山女鱒、岩魚和香魚——《溪流釣魚 3D》！', 'btn.share': '分享',
     'hint.idle.touch': '點水面拋竿／◀ ▶ 移動',
     'msg.driftEnd.touch': '漂流到底——點水面重新拋竿',

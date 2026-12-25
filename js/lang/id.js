@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Tonton iklan untuk kait ulang', 'redo.next': 'Lewati ({s})', 'redo.note': 'Kait lagi ikan yang lepas (sisa {n} / {max})',
     'redo.loading': 'Memuat iklan…', 'redo.fail': 'Iklan gagal dimuat',
     'msg.redo': 'Terkait lagi! Jangan sampai lepas!',
-    'share.text': 'Aku dapat {n} ekor, {s} pt di Mancing Sungai Gunung 3D! {best}', 'share.best': 'Terbesar: {fish} {size} cm.', 'share.redo': ' (kait ulang {r}x)', 'share.tag': ' #MancingSungaiGunung', 'share.dialog': 'Bagikan tangkapan',
+    'share.text': 'Aku dapat {n} ekor, {s} pt di Mancing Sungai Gunung 3D! {best}', 'share.best': 'Terbesar: {fish} {size} cm.', 'share.redo': ' (kait ulang {r}x)', 'share.tag': ' #MancingSungaiGunung #techgym', 'share.dialog': 'Bagikan tangkapan',
     'share.catch': 'Aku dapat {fish} {size} cm di Mancing Sungai Gunung 3D! {extra}', 'share.shaku': 'Shakumono (30 cm+)!', 'share.text0': 'Mancing yamame, iwana, dan ayu di sungai gunung 3D — Mancing Sungai Gunung 3D!', 'btn.share': 'Bagikan',
     'hint.idle.touch': 'Ketuk air untuk lempar / ◀ ▶ jalan',
     'msg.driftEnd.touch': 'Hanyutan habis — ketuk air untuk lempar lagi',

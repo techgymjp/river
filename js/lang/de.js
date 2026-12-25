@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Werbung ansehen & neu haken', 'redo.next': 'Weiter ({s})', 'redo.note': 'Den Entkommenen nochmal haken (noch {n} / {max})',
     'redo.loading': 'Werbung wird geladen…', 'redo.fail': 'Werbung konnte nicht geladen werden',
     'msg.redo': 'Wieder gehakt! Diesmal nicht verlieren!',
-    'share.text': 'Ich habe {n} Fische und {s} Pkt in Forellenbach-Angeln 3D gefangen! {best}', 'share.best': 'Größter: {fish} mit {size} cm.', 'share.redo': ' ({r}x neu gehakt)', 'share.tag': ' #ForellenbachAngeln', 'share.dialog': 'Fang teilen',
+    'share.text': 'Ich habe {n} Fische und {s} Pkt in Forellenbach-Angeln 3D gefangen! {best}', 'share.best': 'Größter: {fish} mit {size} cm.', 'share.redo': ' ({r}x neu gehakt)', 'share.tag': ' #ForellenbachAngeln #techgym', 'share.dialog': 'Fang teilen',
     'share.catch': 'Gelandet: {fish} mit {size} cm – in Forellenbach-Angeln 3D! {extra}', 'share.shaku': 'Ein Shakumono (über 30 cm)!', 'share.text0': 'Auf Yamame, Iwana und Ayu im 3D-Gebirgsbach – Forellenbach-Angeln 3D!', 'btn.share': 'Teilen',
     'hint.idle.touch': 'Wasser antippen: Auswerfen / ◀ ▶: Gehen',
     'msg.driftEnd.touch': 'Drift zu Ende – Wasser antippen zum Auswerfen',

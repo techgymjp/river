@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Xem quảng cáo để móc lại', 'redo.next': 'Bỏ qua ({s})', 'redo.note': 'Móc lại con cá vừa sổng (còn {n} / {max})',
     'redo.loading': 'Đang tải quảng cáo…', 'redo.fail': 'Không tải được quảng cáo',
     'msg.redo': 'Đã móc lại! Lần này đừng để sổng!',
-    'share.text': 'Mình câu được {n} con, {s} pt trong Câu Cá Suối Núi 3D! {best}', 'share.best': 'Lớn nhất: {fish} {size} cm.', 'share.redo': ' (móc lại {r} lần)', 'share.tag': ' #CauCaSuoiNui', 'share.dialog': 'Chia sẻ thành quả',
+    'share.text': 'Mình câu được {n} con, {s} pt trong Câu Cá Suối Núi 3D! {best}', 'share.best': 'Lớn nhất: {fish} {size} cm.', 'share.redo': ' (móc lại {r} lần)', 'share.tag': ' #CauCaSuoiNui #techgym', 'share.dialog': 'Chia sẻ thành quả',
     'share.catch': 'Mình vừa kéo lên con {fish} {size} cm trong Câu Cá Suối Núi 3D! {extra}', 'share.shaku': 'Một con shakumono (30 cm+)!', 'share.text0': 'Câu yamame, iwana và ayu giữa suối núi 3D — Câu Cá Suối Núi 3D!', 'btn.share': 'Chia sẻ',
     'hint.idle.touch': 'Chạm mặt nước để quăng / ◀ ▶ để đi',
     'msg.driftEnd.touch': 'Hết đường trôi — chạm nước để quăng lại',

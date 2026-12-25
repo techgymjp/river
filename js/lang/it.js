@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Guarda un video e riallama', 'redo.next': 'Salta ({s})', 'redo.note': 'Riallama il pesce sfuggito (ne restano {n} / {max})',
     'redo.loading': 'Caricamento annuncio…', 'redo.fail': 'Impossibile caricare l’annuncio',
     'msg.redo': 'Riallamato! Stavolta non fartelo scappare!',
-    'share.text': 'Ho preso {n} pesci e {s} pt in Pesca alla Trota 3D! {best}', 'share.best': 'Il più grande: {fish} da {size} cm.', 'share.redo': ' (riallamati {r} volte)', 'share.tag': ' #PescaAllaTrota', 'share.dialog': 'Condividi il pescato',
+    'share.text': 'Ho preso {n} pesci e {s} pt in Pesca alla Trota 3D! {best}', 'share.best': 'Il più grande: {fish} da {size} cm.', 'share.redo': ' (riallamati {r} volte)', 'share.tag': ' #PescaAllaTrota #techgym', 'share.dialog': 'Condividi il pescato',
     'share.catch': 'Ho salpato un(a) {fish} da {size} cm in Pesca alla Trota 3D! {extra}', 'share.shaku': 'Uno shakumono (oltre 30 cm)!', 'share.text0': 'A pesca di yamame, iwana e ayu in un torrente di montagna in 3D — Pesca alla Trota 3D!', 'btn.share': 'Condividi',
     'hint.idle.touch': 'Tocca l’acqua per lanciare / ◀ ▶ cammina',
     'msg.driftEnd.touch': 'Fine passata — tocca l’acqua per rilanciare',

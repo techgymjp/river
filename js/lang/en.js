@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Watch an ad to re-hook', 'redo.next': 'Skip ({s})', 'redo.note': 'Hook the one that got away again ({n} / {max} left)',
     'redo.loading': 'Loading ad…', 'redo.fail': 'Could not load an ad',
     'msg.redo': 'Re-hooked! Don\'t let it go this time!',
-    'share.text': 'I caught {n} fish for {s} pt in Trout Stream Fishing 3D! {best}', 'share.best': 'Biggest: {fish} {size} cm.', 'share.redo': ' (re-hooked {r}x)', 'share.tag': ' #TroutStreamFishing', 'share.dialog': 'Share your catch',
+    'share.text': 'I caught {n} fish for {s} pt in Trout Stream Fishing 3D! {best}', 'share.best': 'Biggest: {fish} {size} cm.', 'share.redo': ' (re-hooked {r}x)', 'share.tag': ' #TroutStreamFishing #techgym', 'share.dialog': 'Share your catch',
     'share.catch': 'I landed a {size} cm {fish} in Trout Stream Fishing 3D! {extra}', 'share.shaku': 'A shakumono (30 cm+)!', 'share.text0': 'Fishing for yamame, iwana and ayu in a 3D mountain stream — Trout Stream Fishing 3D!', 'btn.share': 'Share',
     'hint.idle.touch': 'Tap the water to cast / ◀ ▶ to walk',
     'msg.driftEnd.touch': 'End of the drift — tap the water to cast again',

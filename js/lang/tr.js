@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Reklam izle, yeniden tak', 'redo.next': 'Geç ({s})', 'redo.note': 'Kaçan balığı yeniden tak ({n} / {max} hak kaldı)',
     'redo.loading': 'Reklam yükleniyor…', 'redo.fail': 'Reklam yüklenemedi',
     'msg.redo': 'Yeniden takıldı! Bu sefer kaçırma!',
-    'share.text': 'Dere Alabalığı Avı 3D’de {n} balık tuttum, {s} puan! {best}', 'share.best': 'En büyüğü: {fish}, {size} cm.', 'share.redo': ' ({r} kez yeniden takıldı)', 'share.tag': ' #DereAlabalığıAvı', 'share.dialog': 'Avını paylaş',
+    'share.text': 'Dere Alabalığı Avı 3D’de {n} balık tuttum, {s} puan! {best}', 'share.best': 'En büyüğü: {fish}, {size} cm.', 'share.redo': ' ({r} kez yeniden takıldı)', 'share.tag': ' #DereAlabalığıAvı #techgym', 'share.dialog': 'Avını paylaş',
     'share.catch': 'Dere Alabalığı Avı 3D’de {size} cm’lik {fish} tuttum! {extra}', 'share.shaku': 'Bir shakumono (30 cm+)!', 'share.text0': '3D dağ deresinde yamame, iwana ve ayu avı: Dere Alabalığı Avı 3D!', 'btn.share': 'Paylaş',
     'hint.idle.touch': 'Atmak için suya dokun / ◀ ▶ yürü',
     'msg.driftEnd.touch': 'Sürüklenme bitti — yeniden at, suya dokun',

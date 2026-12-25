@@ -429,7 +429,7 @@ function endSession() {
 }
 
 // シェア：アプリは Android の共有メニュー、ブラウザは共有メニュー（なければ X の投稿画面）
-const SHARE_URL = 'https://techgym.jp/column/claude-code-game-river/';
+const SHARE_URL = 'https://techgymjp.github.io/river/'; // Web 版（GitHub Pages）
 async function share(text) {
   const native = plugin('Share');
   try {

@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Ver anúncio e refisgar', 'redo.next': 'Pular ({s})', 'redo.note': 'Fisgue de novo o que escapou (restam {n} / {max})',
     'redo.loading': 'Carregando anúncio…', 'redo.fail': 'Não foi possível carregar o anúncio',
     'msg.redo': 'Fisgou de novo! Não deixe escapar desta vez!',
-    'share.text': 'Peguei {n} peixes e fiz {s} pt no Pesca de Trutas 3D! {best}', 'share.best': 'Maior: {fish} de {size} cm.', 'share.redo': ' (refisguei {r}x)', 'share.tag': ' #PescaDeTrutas', 'share.dialog': 'Compartilhe sua pescaria',
+    'share.text': 'Peguei {n} peixes e fiz {s} pt no Pesca de Trutas 3D! {best}', 'share.best': 'Maior: {fish} de {size} cm.', 'share.redo': ' (refisguei {r}x)', 'share.tag': ' #PescaDeTrutas #techgym', 'share.dialog': 'Compartilhe sua pescaria',
     'share.catch': 'Tirei um(a) {fish} de {size} cm no Pesca de Trutas 3D! {extra}', 'share.shaku': 'Um shakumono (30 cm+)!', 'share.text0': 'Pescando yamame, iwana e ayu num riacho de montanha em 3D — Pesca de Trutas 3D!', 'btn.share': 'Compartilhar',
     'hint.idle.touch': 'Toque na água para arremessar / ◀ ▶ andar',
     'msg.driftEnd.touch': 'Fim da deriva — toque na água e arremesse',

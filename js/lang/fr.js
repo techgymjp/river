@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Voir une pub pour repiquer', 'redo.next': 'Passer ({s})', 'redo.note': 'Repiquer le poisson perdu (reste {n} / {max})',
     'redo.loading': 'Chargement de la pub…', 'redo.fail': 'Impossible de charger la pub',
     'msg.redo': 'Repiqué ! Ne le laisse pas filer cette fois !',
-    'share.text': 'J’ai pris {n} poissons pour {s} pts dans Pêche en torrent 3D ! {best}', 'share.best': 'Le plus gros : {fish} de {size} cm.', 'share.redo': ' (repiqué {r} fois)', 'share.tag': ' #PecheEnTorrent', 'share.dialog': 'Partager ta prise',
+    'share.text': 'J’ai pris {n} poissons pour {s} pts dans Pêche en torrent 3D ! {best}', 'share.best': 'Le plus gros : {fish} de {size} cm.', 'share.redo': ' (repiqué {r} fois)', 'share.tag': ' #PecheEnTorrent #techgym', 'share.dialog': 'Partager ta prise',
     'share.catch': 'Prise dans Pêche en torrent 3D : {fish} de {size} cm ! {extra}', 'share.shaku': 'Un shakumono (30 cm et plus) !', 'share.text0': 'Yamame, iwana et ayu dans un torrent de montagne en 3D : Pêche en torrent 3D !', 'btn.share': 'Partager',
     'hint.idle.touch': 'Touche l’eau pour lancer / ◀ ▶ marcher',
     'msg.driftEnd.touch': 'Fin de dérive : touche l’eau pour relancer',

@@ -13,7 +13,7 @@ export default {
     'redo.watch': '광고 보고 다시 걸기', 'redo.next': '건너뛰기 ({s})', 'redo.note': '놓친 물고기를 다시 걸어요 (남은 횟수 {n} / {max})',
     'redo.loading': '광고 불러오는 중…', 'redo.fail': '광고를 불러오지 못했어요',
     'msg.redo': '다시 걸었다! 이번엔 놓치지 마세요!',
-    'share.text': '계류 낚시 3D에서 {n}마리, {s} pt 달성! {best}', 'share.best': '최대어: {fish} {size} cm.', 'share.redo': ' (다시 걸기 {r}회)', 'share.tag': ' #계류낚시3D', 'share.dialog': '조과 공유하기',
+    'share.text': '계류 낚시 3D에서 {n}마리, {s} pt 달성! {best}', 'share.best': '최대어: {fish} {size} cm.', 'share.redo': ' (다시 걸기 {r}회)', 'share.tag': ' #계류낚시3D #techgym', 'share.dialog': '조과 공유하기',
     'share.catch': '계류 낚시 3D에서 {size} cm짜리 {fish} 낚았다! {extra}', 'share.shaku': '월척(30 cm 이상)!', 'share.text0': '3D 산골 계곡에서 산천어·곤들매기·은어를 노린다 — 계류 낚시 3D!', 'btn.share': '공유',
     'hint.idle.touch': '수면 탭: 캐스팅 / ◀ ▶ 이동',
     'msg.driftEnd.touch': '흘림 끝 — 수면을 탭해 다시 던지기',

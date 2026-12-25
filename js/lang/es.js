@@ -13,7 +13,7 @@ export default {
     'redo.watch': 'Ver anuncio y reenganchar', 'redo.next': 'Omitir ({s})', 'redo.note': 'Vuelve a enganchar el que se escapó (quedan {n} / {max})',
     'redo.loading': 'Cargando anuncio…', 'redo.fail': 'No se pudo cargar el anuncio',
     'msg.redo': '¡Reenganchado! ¡Que no se escape esta vez!',
-    'share.text': '¡Pesqué {n} peces y {s} pt en Pesca de Truchas 3D! {best}', 'share.best': 'El mayor: {fish} de {size} cm.', 'share.redo': ' (reenganché {r} veces)', 'share.tag': ' #PescaDeTruchas', 'share.dialog': 'Comparte tu pesca',
+    'share.text': '¡Pesqué {n} peces y {s} pt en Pesca de Truchas 3D! {best}', 'share.best': 'El mayor: {fish} de {size} cm.', 'share.redo': ' (reenganché {r} veces)', 'share.tag': ' #PescaDeTruchas #techgym', 'share.dialog': 'Comparte tu pesca',
     'share.catch': '¡Saqué un(a) {fish} de {size} cm en Pesca de Truchas 3D! {extra}', 'share.shaku': '¡Un shakumono (más de 30 cm)!', 'share.text0': 'Pescando yamame, iwana y ayu en un arroyo de montaña en 3D: ¡Pesca de Truchas 3D!', 'btn.share': 'Compartir',
     'hint.idle.touch': 'Toca el agua para lanzar / ◀ ▶ caminar',
     'msg.driftEnd.touch': 'Fin de la deriva: toca el agua y relanza',
